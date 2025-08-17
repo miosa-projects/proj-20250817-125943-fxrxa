@@ -1,0 +1,13 @@
+{
+  "name": "proj-20250817-125943-fxrxa",
+  "version": "1.0.0",
+  "private": false,
+  "scripts": {
+    "build": "npm --prefix frontend ci && npm --prefix frontend run build && npm --prefix backend ci",
+    "start": "node backend/server.js"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=18"
+  }
+}

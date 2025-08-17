@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: proj-20250817-125943-fxrxa
+    runtime: node
+    repo: https://github.com/OWNER/REPO
+    branch: main
+    region: oregon
+    plan: starter
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
